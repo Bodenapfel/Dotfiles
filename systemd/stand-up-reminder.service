@@ -1,0 +1,7 @@
+[Unit]
+Description=Show the stand-up reminder
+PartOf=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart="/usr/bin/notify-send" --app-name="Stand-up reminder" --urgency=critical --expire-time=0 "Time to stand up" "Take a moment to stand up and stretch."

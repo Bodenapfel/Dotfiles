@@ -1,0 +1,11 @@
+[Unit]
+Description=Remind me to stand up every 45 minutes
+PartOf=graphical-session.target
+
+[Timer]
+OnActiveSec=45min
+OnUnitActiveSec=45min
+AccuracySec=1s
+
+[Install]
+WantedBy=graphical-session.target

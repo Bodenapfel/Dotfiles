@@ -1,0 +1,10 @@
+[Unit]
+Description=Keep the default microphone at 150 percent
+
+[Service]
+ExecStart=/usr/bin/bash %h/.config/systemd/user/mic-volume-150.sh
+Restart=on-failure
+RestartSec=2s
+
+[Install]
+WantedBy=default.target
