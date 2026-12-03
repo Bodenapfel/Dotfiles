@@ -41,7 +41,8 @@ SAVEHIST=10000
 # ──────────────────────────────────────────────
 
 alias ll="ls -l"
-alias update='sudo zypper refresh && sudo zypper dup && flatpak update --user -y && sudo flatpak update --system -y'
+# alias update='sudo zypper refresh && sudo zypper dup && flatpak update --user -y && sudo flatpak update --system -y'
+alias update='sudo dnf upgrade --refresh && flatpak update --user -y && sudo flatpak update --system -y'
 alias hypr="start-hyprland"
 alias clfetch="clear && fastfetch"
 
