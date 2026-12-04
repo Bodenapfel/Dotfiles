@@ -36,6 +36,13 @@ if status is-interactive
   # Abbr
   # ──────────────────────────────────────────────
 
+  # Expand !! to the previous command, including after sudo.
+  function __expand_last_history_item
+    set -q history[1]; or return 1
+    printf '%s\n' "$history[1]"
+  end
+  abbr -a '!!' --position anywhere --function __expand_last_history_item
+
   # tmux
   abbr -a tl 'tmux list-sessions'
   abbr -a ts 'tmux new-session'
