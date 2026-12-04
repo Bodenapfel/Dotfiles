@@ -100,7 +100,8 @@ zstyle ':vcs_info:git:*' formats ' (%b%c%u)'
 zstyle ':vcs_info:git:*' actionformats ' (%b%c%u|%a)'
 
 setopt prompt_subst
-PROMPT='%F{76}%B%n@%m %~${vcs_info_msg_0_}
+# opensuse: 76 (nice green), fedora: 75
+PROMPT='%F{75}%B%n@%m %~${vcs_info_msg_0_}
 >>%f%b '
 
 
