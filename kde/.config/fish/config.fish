@@ -38,13 +38,14 @@ if status is-interactive
 
   # tmux
   abbr -a tl 'tmux list-sessions'
-  abbr -a ts 'tmux new-session -s'
-  abbr -a ta 'tmux attach -t'
-  abbr -a tkss 'tmux kill-session -t'
+  abbr -a ts 'tmux new-session'
+  abbr -a ta 'tmux attach'
+  abbr -a tkss 'tmux kill-session'
   abbr -a tksv 'tmux kill-server'
 
   # git
   abbr -a gcam 'git commit --all --message'
+  abbr -a gc 'git commit'
   abbr -a gst 'git status'
   abbr -a gp 'git push'
   abbr -a ga 'git add'
