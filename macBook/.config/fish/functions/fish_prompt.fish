@@ -7,7 +7,7 @@ function fish_prompt
   set -l last_status $status
   # Fedora blue is xterm color 75.
   # For openSUSE green (xterm 76), use 5fd700 here and green on the TTY.
-  set -l prompt_color 5fafff
+  set -l prompt_color F5C827
   set -l error_color brred
   set -l suffix '>>'
 
