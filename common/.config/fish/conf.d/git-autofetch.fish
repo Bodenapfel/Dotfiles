@@ -5,7 +5,7 @@ if not status is-interactive
     test -w "$dir"; and not test -e "$dir/NO_AUTO_FETCH"; or return
     set -l log "$dir/FETCH_LOG"
     set -l interval "$argv[2]"
-    string match -qr '^[0-9]+$' -- "$interval"; or set interval 60
+    string match -qr '^[0-9]+$' -- "$interval"; or set interval 180
 
     function __dotfiles_fetch_due -a log interval
         not test -L "$log"; or return 1
