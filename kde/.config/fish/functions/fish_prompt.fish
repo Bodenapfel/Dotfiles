@@ -2,6 +2,9 @@ set -g __fish_git_prompt_showdirtystate 1
 set -g __fish_git_prompt_char_stagedstate '+'
 set -g __fish_git_prompt_char_dirtystate '*'
 set -g __fish_git_prompt_char_stateseparator ''
+set -g __fish_git_prompt_showupstream informative
+set -g __fish_git_prompt_char_upstream_ahead '↑'
+set -g __fish_git_prompt_char_upstream_behind '↓'
 
 function fish_prompt
   set -l last_status $status
