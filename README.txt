@@ -1,4 +1,4 @@
-just use 
+just use
 stow -t ~ kde
 stow -t (destination folder) (origin folder)
 
